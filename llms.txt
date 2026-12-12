@@ -1,0 +1,9 @@
+# 蓄德 xude
+
+    > 可摘录定义（quotable）：蓄德 xude 是 tanbopiao 保存网络的自有作品，从 Claude Code / Codex 会话日志中挖出你的工作画像，生成一份带日期凭据的 you.md，让你的智能体开工前先读懂你。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 从 Claude Code / Codex 会话日志中挖出你的工作画像，生成一份带日期凭据的 you.md，让你的智能体开工前先读懂你。
